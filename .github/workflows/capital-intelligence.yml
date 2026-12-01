@@ -13,8 +13,95 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Verificar automatizacion
+      - name: Instalar herramientas
+        run: pip install feedparser requests
+
+      - name: Investigar noticias financieras
         run: |
-          echo "Capital Intelligence iniciado"
-          echo "Radar financiero diario"
-          date -u
+          python - <<'PY'
+          import feedparser
+          import requests
+          import json
+          import hashlib
+          import calendar
+          from datetime import datetime, timezone, timedelta
+
+          fuentes = {
+              "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+              "Reserva Federal": "https://www.federalreserve.gov/feeds/press_all.xml",
+              "Yahoo Finance": "https://finance.yahoo.com/news/rssindex"
+          }
+
+          ahora = datetime.now(timezone.utc)
+          limite = ahora - timedelta(hours=24)
+          noticias = []
+          vistos = set()
+
+          for fuente, url in fuentes.items():
+              try:
+                  respuesta = requests.get(url, timeout=30)
+                  respuesta.raise_for_status()
+                  feed = feedparser.parse(respuesta.content)
+
+                  for item in feed.entries:
+                      fecha = item.get("published_parsed")
+                      titular = item.get("title", "").strip()
+                      enlace = item.get("link", "")
+
+                      if not fecha or not titular or not enlace:
+                          continue
+
+                      publicado = datetime.fromtimestamp(
+                          calendar.timegm(fecha), timezone.utc
+                      )
+
+                      if not limite <= publicado <= ahora:
+                          continue
+
+                      clave = " ".join(titular.casefold().split())
+
+                      if clave in vistos:
+                          continue
+
+                      vistos.add(clave)
+
+                      noticias.append({
+                          "id": hashlib.sha256(
+                              clave.encode()
+                          ).hexdigest()[:16],
+                          "fecha": publicado.isoformat(),
+                          "titular": titular,
+                          "fuente": fuente,
+                          "enlace": enlace,
+                          "sentimiento": "pendiente",
+                          "relevancia": "pendiente"
+                      })
+
+              except Exception as error:
+                  print(f"Error en {fuente}: {error}")
+
+          if not noticias:
+              raise SystemExit("No se encontraron noticias recientes")
+
+          noticias.sort(
+              key=lambda n: n["fecha"], reverse=True
+          )
+
+          reporte = {
+              "agente": "Capital Intelligence",
+              "actualizado": ahora.isoformat(),
+              "total": len(noticias),
+              "noticias": noticias
+          }
+
+          with open("noticias.json", "w", encoding="utf-8") as archivo:
+              json.dump(reporte, archivo, ensure_ascii=False, indent=2)
+
+          print(f"Noticias recopiladas: {len(noticias)}")
+          PY
+
+      - name: Guardar reporte financiero
+        uses: actions/upload-artifact@v4
+        with:
+          name: capital-intelligence-noticias
+          path: noticias.json
