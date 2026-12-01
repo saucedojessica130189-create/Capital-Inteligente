@@ -1,0 +1,20 @@
+name: Capital Intelligence - Daily News
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  daily-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verificar automatizacion
+        run: |
+          echo "Capital Intelligence iniciado"
+          echo "Radar financiero diario"
+          date -u
