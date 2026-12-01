@@ -1,3 +1,4 @@
+
 name: Capital Intelligence - Daily News
 
 on:
@@ -23,19 +24,21 @@ jobs:
           import requests
           import json
           import hashlib
-          import calendar
           from datetime import datetime, timezone, timedelta
 
           fuentes = {
-              "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
               "Reserva Federal": "https://www.federalreserve.gov/feeds/press_all.xml",
-              "Yahoo Finance": "https://finance.yahoo.com/news/rssindex"
+              "BLS": "https://www.bls.gov/feed/bls_latest.rss",
+              "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
+              "The Guardian Business": "https://www.theguardian.com/business/rss",
+              "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
           }
 
           ahora = datetime.now(timezone.utc)
           limite = ahora - timedelta(hours=24)
           noticias = []
           vistos = set()
+          errores = []
 
           for fuente, url in fuentes.items():
               try:
@@ -45,52 +48,52 @@ jobs:
 
                   for item in feed.entries:
                       fecha = item.get("published_parsed")
+                      if not fecha:
+                          continue
+
+                      fecha = datetime(*fecha[:6], tzinfo=timezone.utc)
+
+                      if not limite <= fecha <= ahora:
+                          continue
+
                       titular = item.get("title", "").strip()
-                      enlace = item.get("link", "")
+                      enlace = item.get("link", "").strip()
 
-                      if not fecha or not titular or not enlace:
+                      if not titular or not enlace:
                           continue
 
-                      publicado = datetime.fromtimestamp(
-                          calendar.timegm(fecha), timezone.utc
-                      )
+                      clave = " ".join(titular.lower().split())
 
-                      if not limite <= publicado <= ahora:
+                      if clave in vistos or enlace in vistos:
                           continue
 
-                      clave = " ".join(titular.casefold().split())
-
-                      if clave in vistos:
-                          continue
-
-                      vistos.add(clave)
+                      vistos.update([clave, enlace])
 
                       noticias.append({
-                          "id": hashlib.sha256(
-                              clave.encode()
-                          ).hexdigest()[:16],
-                          "fecha": publicado.isoformat(),
+                          "id": hashlib.sha256(enlace.encode()).hexdigest()[:16],
+                          "fecha": fecha.isoformat(),
                           "titular": titular,
                           "fuente": fuente,
                           "enlace": enlace,
                           "sentimiento": "pendiente",
-                          "relevancia": "pendiente"
+                          "relevancia": "pendiente",
+                          "activos": []
                       })
 
+                  print(f"Fuente consultada: {fuente}")
+
               except Exception as error:
+                  errores.append({"fuente": fuente, "error": str(error)})
                   print(f"Error en {fuente}: {error}")
 
-          if not noticias:
-              raise SystemExit("No se encontraron noticias recientes")
-
-          noticias.sort(
-              key=lambda n: n["fecha"], reverse=True
-          )
+          noticias.sort(key=lambda n: n["fecha"], reverse=True)
 
           reporte = {
               "agente": "Capital Intelligence",
               "actualizado": ahora.isoformat(),
               "total": len(noticias),
+              "estado": "datos_recopilados" if noticias else "sin_datos",
+              "errores": errores,
               "noticias": noticias
           }
 
