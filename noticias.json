@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-03T13:47:38.369270+00:00",
-  "total": 23,
+  "actualizado": "2026-12-04T12:58:23.146685+00:00",
+  "total": 17,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,8 +15,148 @@
   ],
   "noticias": [
     {
+      "id": "45661b8941e1b127",
+      "fecha": "2026-12-04T12:41:08+00:00",
+      "titular": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "201b02b6042d536e",
+      "fecha": "2026-12-04T12:17:21+00:00",
+      "titular": "OECD upgrades UK growth outlook but  says inflation risks remain",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "fc5b4e85c67f3612",
+      "fecha": "2026-12-04T11:44:26+00:00",
+      "titular": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "832660188153288c",
+      "fecha": "2026-12-04T10:09:32+00:00",
+      "titular": "Bitcoin hits two-year low over AI encryption fears",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "f507dd8766dd5dc2",
+      "fecha": "2026-12-04T06:26:00+00:00",
+      "titular": "Who are the winners and losers from the Scottish Budget?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "07acc67ccdb246e9",
+      "fecha": "2026-12-04T01:51:56+00:00",
+      "titular": "Number of billionaires hits record high, banking giant says",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "0ee167329570a7e3",
+      "fecha": "2026-12-04T00:14:54+00:00",
+      "titular": "Why people see totally different social media comments",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "4c4c834d357c65f1",
+      "fecha": "2026-12-04T00:09:49+00:00",
+      "titular": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "482ba59738530064",
+      "fecha": "2026-12-03T22:51:27+00:00",
+      "titular": "The biggest revelations of Jensen Huang's week in Washington",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "e6baaec7f193416e",
+      "fecha": "2026-12-03T21:54:11+00:00",
+      "titular": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "88766cab8a0555b3",
+      "fecha": "2026-12-03T21:29:18+00:00",
+      "titular": "Licence fee decision will be made with cost of living in mind, PM says",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "20d1187f1b12e904",
+      "fecha": "2026-12-03T19:07:34+00:00",
+      "titular": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "3e132c1ef0fc0360",
+      "fecha": "2026-12-03T18:53:03+00:00",
+      "titular": "China seeks to regulate relationships between humans and robots",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "cb84d5e535558cf0",
+      "fecha": "2026-12-03T18:00:36+00:00",
+      "titular": "'There's nothing tangible in this Budget - it's performative empathy'",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
       "id": "74482f51809718c0",
-      "fecha": "2026-12-03T13:19:58+00:00",
+      "fecha": "2026-12-03T17:49:22+00:00",
       "titular": "Electricity grid operator boss resigns as government backs fresh leadership",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
@@ -25,221 +165,21 @@
       "activos": []
     },
     {
-      "id": "e6baaec7f193416e",
-      "fecha": "2026-12-03T12:49:10+00:00",
-      "titular": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "873fa9a5a2665fcf",
-      "fecha": "2026-12-03T12:36:41+00:00",
-      "titular": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "id": "993f4e5de6bebd93",
+      "fecha": "2026-12-03T15:17:00+00:00",
+      "titular": "The Briefing Room",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "860ddf90a78cb399",
-      "fecha": "2026-12-03T11:00:49+00:00",
-      "titular": "Make Europe great again: how the rising far right wants to emulate America",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+      "enlace": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
       "id": "af55a975da928b2d",
-      "fecha": "2026-12-03T10:52:23+00:00",
+      "fecha": "2026-12-03T14:55:41+00:00",
       "titular": "Tech companies issue urgent call for advanced security over AI threat",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "1dff0333c380764a",
-      "fecha": "2026-12-03T10:18:30+00:00",
-      "titular": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "482ba59738530064",
-      "fecha": "2026-12-03T09:48:56+00:00",
-      "titular": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "ad325e30baaa6686",
-      "fecha": "2026-12-03T07:12:58+00:00",
-      "titular": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "cb84d5e535558cf0",
-      "fecha": "2026-12-03T06:39:10+00:00",
-      "titular": "'I'm on a low income - this economy's like a bin fire'",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "9f4e7274d6852021",
-      "fecha": "2026-12-03T06:24:57+00:00",
-      "titular": "The risks of selling your gold in 'Wild West' market",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "07b45413380ff5bf",
-      "fecha": "2026-12-03T00:52:38+00:00",
-      "titular": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "cd47c0b504039c9d",
-      "fecha": "2026-12-03T00:31:07+00:00",
-      "titular": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e8e679ef89a883b3",
-      "fecha": "2026-12-03T00:08:05+00:00",
-      "titular": "'It used to be against my morals': The young defence entrepreneurs",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "634b84fb29184978",
-      "fecha": "2026-12-03T00:01:33+00:00",
-      "titular": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "1fc9d902cc71bf03",
-      "fecha": "2026-12-02T22:37:03+00:00",
-      "titular": "Decision on Rosebank oil field likely to be pushed into next year",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "c6b9bddcb0f56384",
-      "fecha": "2026-12-02T22:24:38+00:00",
-      "titular": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "46d522bc06ac8acc",
-      "fecha": "2026-12-02T21:35:09+00:00",
-      "titular": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "f6e362ba5bbb00f1",
-      "fecha": "2026-12-02T20:01:10+00:00",
-      "titular": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "35939c4cde949ace",
-      "fecha": "2026-12-02T16:43:06+00:00",
-      "titular": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "3e405e1fa12376f4",
-      "fecha": "2026-12-02T16:12:07+00:00",
-      "titular": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "844fe6b2203b831e",
-      "fecha": "2026-12-02T15:15:51+00:00",
-      "titular": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "38241f8adddb75a6",
-      "fecha": "2026-12-02T14:48:03+00:00",
-      "titular": "Open second bank account in case of cyber shutdown, Britons told",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "543e2670fc3d976a",
-      "fecha": "2026-12-02T14:00:34+00:00",
-      "titular": "Nearly half of US states failing at child labor protections, report finds",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
