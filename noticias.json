@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-06T12:42:02.120500+00:00",
-  "total": 6,
+  "actualizado": "2026-12-07T12:51:22.323091+00:00",
+  "total": 16,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,8 +15,138 @@
   ],
   "noticias": [
     {
+      "id": "256a9fb526156fea",
+      "fecha": "2026-12-07T12:43:41+00:00",
+      "titular": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "36eb103e08f0e90d",
+      "fecha": "2026-12-07T12:37:34+00:00",
+      "titular": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "423c82f667c90a75",
+      "fecha": "2026-12-07T11:56:44+00:00",
+      "titular": "New 23-hour-a-day Wall Street trading kicks off",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "2b00370c3357b0e9",
+      "fecha": "2026-12-07T11:00:23+00:00",
+      "titular": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1aa0712a85eb8ebd",
+      "fecha": "2026-12-07T10:47:52+00:00",
+      "titular": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "76fb74b8697dec5c",
+      "fecha": "2026-12-07T09:30:42+00:00",
+      "titular": "Distilleries say tax rises forcing them to change how they work",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "e734eea94b9ac7f5",
+      "fecha": "2026-12-07T09:11:39+00:00",
+      "titular": "Are you already spending too much? Here's how to stop",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "e298c5fdaa780e12",
+      "fecha": "2026-12-07T09:09:20+00:00",
+      "titular": "Warning ticket prices will rise if more budget airlines collapse",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "91aaccb5a0780b87",
+      "fecha": "2026-12-07T06:19:22+00:00",
+      "titular": "I save £10k a year in childcare by crossing the border",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "e138a94a14f5a922",
+      "fecha": "2026-12-07T06:00:17+00:00",
+      "titular": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "a677ba5900d56ab6",
+      "fecha": "2026-12-07T00:28:13+00:00",
+      "titular": "India wants to be a chip powerhouse. What's standing in its way?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "502c63d02c085c1f",
+      "fecha": "2026-12-06T21:30:00+00:00",
+      "titular": "Business Daily",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "0cb2467172f72104",
+      "fecha": "2026-12-06T18:46:09+00:00",
+      "titular": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
       "id": "5a85df9b200eb199",
-      "fecha": "2026-12-06T11:56:35+00:00",
+      "fecha": "2026-12-06T14:43:37+00:00",
       "titular": "Business secretary warns against laws to slow AI development",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -25,51 +155,21 @@
       "activos": []
     },
     {
-      "id": "a18e9b2f9841394b",
-      "fecha": "2026-12-06T11:04:08+00:00",
-      "titular": "Two British men freed after 18 years in Dubai prison",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "id": "e0c4eb8fc68e48dd",
+      "fecha": "2026-12-06T14:39:33+00:00",
+      "titular": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "ca9e2f32e64f9cd2",
-      "fecha": "2026-12-06T07:30:21+00:00",
-      "titular": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "id": "e1191c6b55f81d81",
+      "fecha": "2026-12-06T12:58:27+00:00",
+      "titular": "Burnham's meetings with Man City to be published 'shortly', minister says",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "6706288ddad515d3",
-      "fecha": "2026-12-06T01:04:36+00:00",
-      "titular": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "24b1467680a609e6",
-      "fecha": "2026-12-06T00:57:49+00:00",
-      "titular": "Do you need a back-up bank account? Why millions of people already have one",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "97bb51707a3fd383",
-      "fecha": "2026-12-06T00:04:01+00:00",
-      "titular": "People going without heating due to 'diabolical' price of oil",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
