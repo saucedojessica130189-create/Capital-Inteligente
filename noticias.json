@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-10T13:21:23.750077+00:00",
-  "total": 24,
+  "actualizado": "2026-12-11T13:07:13.766862+00:00",
+  "total": 21,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,18 +15,198 @@
   ],
   "noticias": [
     {
-      "id": "f61b405d3487e060",
-      "fecha": "2026-12-10T13:11:28+00:00",
-      "titular": "Politicians approve budget 'to steady ship'",
+      "id": "b3a33af49f63f0d0",
+      "fecha": "2026-12-11T12:29:12+00:00",
+      "titular": "We are championing 'overlooked' independent businesses",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "a1a3354677f62343",
+      "fecha": "2026-12-11T12:14:37+00:00",
+      "titular": "NHS contract with Palantir to cost three times original estimate",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "53b1e2d87ee21bc4",
+      "fecha": "2026-12-11T11:15:53+00:00",
+      "titular": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "0ce2ec645c041ea8",
+      "fecha": "2026-12-11T10:07:51+00:00",
+      "titular": "UK economy stalls in October but overall growth robust",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1a60548a624e68ba",
+      "fecha": "2026-12-11T08:45:53+00:00",
+      "titular": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "21319fd9f28c925f",
+      "fecha": "2026-12-11T06:20:05+00:00",
+      "titular": "What GWR renationalisation means for passengers",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "40df0fbb4734d279",
+      "fecha": "2026-12-11T06:19:42+00:00",
+      "titular": "Mice destroy £10k of donated toys before Christmas",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "bc1cf7d96d5ae69c",
+      "fecha": "2026-12-11T06:15:25+00:00",
+      "titular": "Christmas gifts donated for 1,400 children",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "99495a53732bb454",
+      "fecha": "2026-12-11T04:44:15+00:00",
+      "titular": "Who is Time Person of The Year Dario Amodei?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "9b2c675b0fd64928",
+      "fecha": "2026-12-11T01:34:21+00:00",
+      "titular": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "56ba65643610ce38",
+      "fecha": "2026-12-11T00:02:31+00:00",
+      "titular": "Why packaging is becoming collectable",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "97eca2b4e87b9908",
+      "fecha": "2026-12-11T00:01:36+00:00",
+      "titular": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "2210755fe6d27359",
+      "fecha": "2026-12-10T22:02:47+00:00",
+      "titular": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "aa34628d7840f8b1",
+      "fecha": "2026-12-10T19:49:11+00:00",
+      "titular": "Construction jobs shielded as visa rules tightened further",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "9ce4ebd9066d7f81",
+      "fecha": "2026-12-10T16:45:00+00:00",
+      "titular": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "fuente": "Reserva Federal",
+      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "dcf1a7d20372b5b7",
+      "fecha": "2026-12-10T15:32:07+00:00",
+      "titular": "Woman claims £12m lottery prize after ticket thrown in bin",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "12667a7f88fae0aa",
+      "fecha": "2026-12-10T14:54:14+00:00",
+      "titular": "Gatwick Airport announces £7bn investment",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "96faa508b0e30813",
+      "fecha": "2026-12-10T14:37:50+00:00",
+      "titular": "US inflation steady at 3.7% - here's what is happening with prices",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "00268788e0ef916b",
+      "fecha": "2026-12-10T14:17:21+00:00",
+      "titular": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
       "id": "aa3adc68ffce41f0",
-      "fecha": "2026-12-10T12:58:05+00:00",
+      "fecha": "2026-12-10T13:26:22+00:00",
       "titular": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
@@ -35,221 +215,11 @@
       "activos": []
     },
     {
-      "id": "555245c6a2db8653",
-      "fecha": "2026-12-10T12:48:14+00:00",
-      "titular": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "id": "f61b405d3487e060",
+      "fecha": "2026-12-10T13:11:28+00:00",
+      "titular": "Politicians approve budget 'to steady ship'",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "1678ab8dde7627fc",
-      "fecha": "2026-12-10T12:03:26+00:00",
-      "titular": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "387e00ce4f74415c",
-      "fecha": "2026-12-10T10:26:20+00:00",
-      "titular": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "29b07a9029c8bee2",
-      "fecha": "2026-12-10T10:10:25+00:00",
-      "titular": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "cc280349f52849c2",
-      "fecha": "2026-12-10T08:18:07+00:00",
-      "titular": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "7957ed35eb4222e7",
-      "fecha": "2026-12-10T07:44:17+00:00",
-      "titular": "What Jensen Huang's $1 Nvidia salary actually means",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "797a5701e000d1e0",
-      "fecha": "2026-12-10T06:19:52+00:00",
-      "titular": "Can you trim your Christmas food bill?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "5f73c6b047d92b6d",
-      "fecha": "2026-12-10T00:00:10+00:00",
-      "titular": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8daffbfec861922e",
-      "fecha": "2026-12-09T23:05:22+00:00",
-      "titular": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "adbb1f22f9a3e9bc",
-      "fecha": "2026-12-09T22:49:18+00:00",
-      "titular": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "417e8ea5f8739dd6",
-      "fecha": "2026-12-09T21:05:59+00:00",
-      "titular": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "dba091e26113d886",
-      "fecha": "2026-12-09T21:02:37+00:00",
-      "titular": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "505938985f46da93",
-      "fecha": "2026-12-09T19:19:54+00:00",
-      "titular": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "6c82dcd614ef4a94",
-      "fecha": "2026-12-09T19:12:42+00:00",
-      "titular": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "099188dc1b6a7766",
-      "fecha": "2026-12-09T19:05:08+00:00",
-      "titular": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8855bc9babf29b29",
-      "fecha": "2026-12-09T19:00:00+00:00",
-      "titular": "Federal Reserve issues FOMC statement",
-      "fuente": "Reserva Federal",
-      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "0d24312979791744",
-      "fecha": "2026-12-09T19:00:00+00:00",
-      "titular": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "fuente": "Reserva Federal",
-      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "cb47a0395a2aefc6",
-      "fecha": "2026-12-09T17:45:48+00:00",
-      "titular": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "9047e0562381dc82",
-      "fecha": "2026-12-09T15:52:06+00:00",
-      "titular": "Third of adults struggle financially, survey says",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "0fd4af9e1bc2c4e4",
-      "fecha": "2026-12-09T15:40:05+00:00",
-      "titular": "Living wage campaign sets higher rate for 2027",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "993af833b5a6b966",
-      "fecha": "2026-12-09T14:56:28+00:00",
-      "titular": "Are you eligible for a £10 Christmas bonus?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8cb15b294d6cd3f1",
-      "fecha": "2026-12-09T14:44:10+00:00",
-      "titular": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
