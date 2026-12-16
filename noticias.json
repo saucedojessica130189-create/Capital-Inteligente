@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-15T13:13:40.744232+00:00",
-  "total": 16,
+  "actualizado": "2026-12-16T12:33:37.804269+00:00",
+  "total": 23,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,38 +15,138 @@
   ],
   "noticias": [
     {
-      "id": "f73a09f09b473c1a",
-      "fecha": "2026-12-15T13:07:23+00:00",
-      "titular": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "id": "428c317337fd4a77",
+      "fecha": "2026-12-16T12:28:25+00:00",
+      "titular": "What is happening to UK prices?",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "36cd3c0348009494",
-      "fecha": "2026-12-15T12:12:32+00:00",
-      "titular": "Car finance compensation scheme axed - how does it affect you?",
+      "id": "0a60c9a8ded32920",
+      "fecha": "2026-12-16T12:01:59+00:00",
+      "titular": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "b4b6f0e8d498f4d0",
-      "fecha": "2026-12-15T12:06:41+00:00",
-      "titular": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "id": "9f27e8736b42de90",
+      "fecha": "2026-12-16T11:50:47+00:00",
+      "titular": "Is Christmas more expensive this year?",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "bd9ab6075ca301a7",
+      "fecha": "2026-12-16T09:11:30+00:00",
+      "titular": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "02afdb071a1b5c61",
+      "fecha": "2026-12-16T09:09:25+00:00",
+      "titular": "Government to propose £150 fee on all households to fund BBC",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "4c6f6af70b5ac954",
+      "fecha": "2026-12-16T07:44:32+00:00",
+      "titular": "Tesco plans grocery deliveries by drone",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "d2a0f8f878a5fa2a",
+      "fecha": "2026-12-16T07:41:22+00:00",
+      "titular": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "995c0b925577e572",
+      "fecha": "2026-12-16T05:55:59+00:00",
+      "titular": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1dd205f2c2ce17d8",
+      "fecha": "2026-12-16T03:00:46+00:00",
+      "titular": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "7a25d69784419bbe",
+      "fecha": "2026-12-15T20:12:06+00:00",
+      "titular": "Credit union closes as members' savings returned",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1e00096699358d7a",
+      "fecha": "2026-12-15T19:02:17+00:00",
+      "titular": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "c3f045be2d3c79b6",
+      "fecha": "2026-12-15T17:36:26+00:00",
+      "titular": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "646b3e917024cf17",
+      "fecha": "2026-12-15T17:03:47+00:00",
+      "titular": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
       "id": "89003601e7c1e653",
-      "fecha": "2026-12-15T11:52:01+00:00",
+      "fecha": "2026-12-15T16:46:39+00:00",
       "titular": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
@@ -55,8 +155,78 @@
       "activos": []
     },
     {
+      "id": "8c15bd83e2c98d53",
+      "fecha": "2026-12-15T15:22:51+00:00",
+      "titular": "Mis-sold car finance scheme scrapped - what happens now?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "2e984d99b61ad91d",
+      "fecha": "2026-12-15T15:14:24+00:00",
+      "titular": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "b4b6f0e8d498f4d0",
+      "fecha": "2026-12-15T15:06:25+00:00",
+      "titular": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "36cd3c0348009494",
+      "fecha": "2026-12-15T14:30:22+00:00",
+      "titular": "Car finance compensation scheme axed - how does it affect you?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "2f833277792ac8b7",
+      "fecha": "2026-12-15T14:06:38+00:00",
+      "titular": "Tesla's self-driving system approved for whole of EU",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "ade5a72fe413ace0",
+      "fecha": "2026-12-15T13:55:23+00:00",
+      "titular": "Three people injured in plane collision on the ground at New York’s JFK airport",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "6c1ff9e433c9af76",
+      "fecha": "2026-12-15T13:46:54+00:00",
+      "titular": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
       "id": "22ef1820b82c0814",
-      "fecha": "2026-12-15T09:31:02+00:00",
+      "fecha": "2026-12-15T13:31:51+00:00",
       "titular": "UK electric vehicle sales target to be cut by government",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
@@ -65,111 +235,11 @@
       "activos": []
     },
     {
-      "id": "633b798edbb1c9e2",
-      "fecha": "2026-12-15T08:44:20+00:00",
-      "titular": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "id": "f73a09f09b473c1a",
+      "fecha": "2026-12-15T13:07:23+00:00",
+      "titular": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4a816152430d7747",
-      "fecha": "2026-12-15T04:05:57+00:00",
-      "titular": "US signs trade deals with Vietnam and India at G20",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "b43a7461902c5cdb",
-      "fecha": "2026-12-15T02:21:05+00:00",
-      "titular": "First major redesign of euro banknotes revealed",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2e984d99b61ad91d",
-      "fecha": "2026-12-15T00:55:35+00:00",
-      "titular": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "9b3f5107501d4776",
-      "fecha": "2026-12-15T00:03:13+00:00",
-      "titular": "Will the Nvidia scandal help rival chip makers?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "d6d5ee6c8d099053",
-      "fecha": "2026-12-14T21:30:00+00:00",
-      "titular": "Business Daily",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2bb322f8e9f635c7",
-      "fecha": "2026-12-14T17:52:09+00:00",
-      "titular": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e0b2b90818510749",
-      "fecha": "2026-12-14T17:21:14+00:00",
-      "titular": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "fa60f9f4f9c1f184",
-      "fecha": "2026-12-14T15:44:55+00:00",
-      "titular": "Trade wars, real wars and the economics of the G20",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "926d73d337ff90f2",
-      "fecha": "2026-12-14T15:35:35+00:00",
-      "titular": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "f3e757e7ccd0e325",
-      "fecha": "2026-12-14T14:38:35+00:00",
-      "titular": "What's happening with BP's sell-off in the North Sea?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
