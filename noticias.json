@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-18T12:27:34.865958+00:00",
-  "total": 25,
+  "actualizado": "2026-12-19T12:22:14.793773+00:00",
+  "total": 6,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,251 +15,61 @@
   ],
   "noticias": [
     {
-      "id": "16b8e88af6ccf38c",
-      "fecha": "2026-12-18T12:20:42+00:00",
-      "titular": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "id": "aa4d445923e98662",
+      "fecha": "2026-12-19T09:01:46+00:00",
+      "titular": "Late Christmas shopping surge 'essential' says retail association",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "87861f3bfd83e672",
+      "fecha": "2026-12-19T07:20:07+00:00",
+      "titular": "Is it still affordable to study in Bristol?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "730bb5eb60bdd5fa",
+      "fecha": "2026-12-19T07:12:39+00:00",
+      "titular": "Flat owners complain about 'unfair' service charges",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "cc38bf95f3a7e882",
+      "fecha": "2026-12-19T06:39:30+00:00",
+      "titular": "What's your total Christmas present spend?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "3fc0749a122bb737",
+      "fecha": "2026-12-18T21:26:25+00:00",
+      "titular": "Gas bills to rise by £237 a year from January",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
       "id": "e53cf84bf1adf7cd",
-      "fecha": "2026-12-18T11:56:13+00:00",
+      "fecha": "2026-12-18T16:25:48+00:00",
       "titular": "We have never seen this many cyber-attacks. This is why they're happening",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "f25a8e18e1c96522",
-      "fecha": "2026-12-18T10:28:56+00:00",
-      "titular": "Flood of console sales for GTA 6 drives up UK retail activity",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "b461306a3ddf3fd1",
-      "fecha": "2026-12-18T08:12:12+00:00",
-      "titular": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "146deaf09a70d952",
-      "fecha": "2026-12-18T07:48:21+00:00",
-      "titular": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "9fc041064a3ccdf0",
-      "fecha": "2026-12-18T06:00:23+00:00",
-      "titular": "'Judge me on the cost of living' says PM",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "868651828eac864b",
-      "fecha": "2026-12-18T02:13:28+00:00",
-      "titular": "Crypto thefts soar past $9bn to new high, researchers say",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2085cbf17af42fab",
-      "fecha": "2026-12-18T00:42:47+00:00",
-      "titular": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "01e3cb4434992eb6",
-      "fecha": "2026-12-18T00:02:50+00:00",
-      "titular": "Amazon versus Walmart – the race for faster delivery",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4d8bb0f52ba8242c",
-      "fecha": "2026-12-18T00:01:55+00:00",
-      "titular": "Why some cyclists run red lights - and what could stop them",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8b76c9ab02743720",
-      "fecha": "2026-12-17T23:22:33+00:00",
-      "titular": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "564842a5091a9dcd",
-      "fecha": "2026-12-17T20:47:12+00:00",
-      "titular": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8180dba282188de8",
-      "fecha": "2026-12-17T20:30:00+00:00",
-      "titular": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "fuente": "Reserva Federal",
-      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4aabe6b5cf891da8",
-      "fecha": "2026-12-17T19:15:50+00:00",
-      "titular": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e9749aee04ee96ff",
-      "fecha": "2026-12-17T18:35:47+00:00",
-      "titular": "Christmas joy for Poundland workers after jobs are saved",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "c6116ec522483c0c",
-      "fecha": "2026-12-17T17:26:57+00:00",
-      "titular": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "70d5ea88ccbce607",
-      "fecha": "2026-12-17T16:30:26+00:00",
-      "titular": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "1908d4b44d849fd5",
-      "fecha": "2026-12-17T16:00:00+00:00",
-      "titular": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "fuente": "Reserva Federal",
-      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "716d09a45ee61345",
-      "fecha": "2026-12-17T16:00:00+00:00",
-      "titular": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "fuente": "Reserva Federal",
-      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4f21fcb6ccbf1a8d",
-      "fecha": "2026-12-17T15:34:08+00:00",
-      "titular": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "220b463477aa4ea4",
-      "fecha": "2026-12-17T14:04:59+00:00",
-      "titular": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "1f48d1b778860cc7",
-      "fecha": "2026-12-17T14:03:48+00:00",
-      "titular": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e4d30dd890d180c8",
-      "fecha": "2026-12-17T13:43:08+00:00",
-      "titular": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "9d7198452252d821",
-      "fecha": "2026-12-17T13:35:42+00:00",
-      "titular": "Staff and customers relieved budget retailer Poundland saved",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2e4d7e40a4f24932",
-      "fecha": "2026-12-17T13:16:11+00:00",
-      "titular": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
