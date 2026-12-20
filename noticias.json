@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-19T12:22:14.793773+00:00",
-  "total": 6,
+  "actualizado": "2026-12-20T16:28:54.563663+00:00",
+  "total": 5,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,61 +15,51 @@
   ],
   "noticias": [
     {
-      "id": "aa4d445923e98662",
-      "fecha": "2026-12-19T09:01:46+00:00",
-      "titular": "Late Christmas shopping surge 'essential' says retail association",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "id": "c531a92e2f3325a6",
+      "fecha": "2026-12-20T14:00:07+00:00",
+      "titular": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "87861f3bfd83e672",
-      "fecha": "2026-12-19T07:20:07+00:00",
-      "titular": "Is it still affordable to study in Bristol?",
+      "id": "abe1efc0d9f714b4",
+      "fecha": "2026-12-20T09:37:08+00:00",
+      "titular": "Iran bans sale of GTA 6 over violence and nudity",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "730bb5eb60bdd5fa",
-      "fecha": "2026-12-19T07:12:39+00:00",
-      "titular": "Flat owners complain about 'unfair' service charges",
+      "id": "f80bc866084ff235",
+      "fecha": "2026-12-20T07:40:58+00:00",
+      "titular": "BBQ was used to heat home, fire service says",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "cc38bf95f3a7e882",
-      "fecha": "2026-12-19T06:39:30+00:00",
-      "titular": "What's your total Christmas present spend?",
+      "id": "e9c6f19d43f3c999",
+      "fecha": "2026-12-20T06:47:12+00:00",
+      "titular": "The food banks relieving Christmas anxiety",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "3fc0749a122bb737",
-      "fecha": "2026-12-18T21:26:25+00:00",
-      "titular": "Gas bills to rise by £237 a year from January",
+      "id": "bc50a72f23ca1c14",
+      "fecha": "2026-12-20T00:40:33+00:00",
+      "titular": "I asked an AI bot to make my phone calls. Here's what happened",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e53cf84bf1adf7cd",
-      "fecha": "2026-12-18T16:25:48+00:00",
-      "titular": "We have never seen this many cyber-attacks. This is why they're happening",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
