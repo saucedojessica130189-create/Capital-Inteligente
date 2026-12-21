@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-20T16:28:54.563663+00:00",
-  "total": 5,
+  "actualizado": "2026-12-21T20:32:35.480258+00:00",
+  "total": 9,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,51 +15,91 @@
   ],
   "noticias": [
     {
-      "id": "c531a92e2f3325a6",
-      "fecha": "2026-12-20T14:00:07+00:00",
-      "titular": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "id": "6055157d4cefa543",
+      "fecha": "2026-12-21T15:54:41+00:00",
+      "titular": "China vows measures against US laws to restrict AI chip exports",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "6907129f9106a043",
+      "fecha": "2026-12-21T14:53:39+00:00",
+      "titular": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1c52b23e88e60787",
+      "fecha": "2026-12-21T11:28:45+00:00",
+      "titular": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
       "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "enlace": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "abe1efc0d9f714b4",
-      "fecha": "2026-12-20T09:37:08+00:00",
-      "titular": "Iran bans sale of GTA 6 over violence and nudity",
+      "id": "e41a5631e8ee2b0c",
+      "fecha": "2026-12-21T10:50:14+00:00",
+      "titular": "South East Water shareholders exploring possible sale",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "f80bc866084ff235",
-      "fecha": "2026-12-20T07:40:58+00:00",
-      "titular": "BBQ was used to heat home, fire service says",
+      "id": "c19505f10f4c63fc",
+      "fecha": "2026-12-21T05:59:06+00:00",
+      "titular": "Controversial park homes fee could be scrapped",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "e9c6f19d43f3c999",
-      "fecha": "2026-12-20T06:47:12+00:00",
-      "titular": "The food banks relieving Christmas anxiety",
+      "id": "ac472107f578443e",
+      "fecha": "2026-12-21T05:49:49+00:00",
+      "titular": "Hundreds given free meals at Christmas event",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "bc50a72f23ca1c14",
-      "fecha": "2026-12-20T00:40:33+00:00",
-      "titular": "I asked an AI bot to make my phone calls. Here's what happened",
+      "id": "af3ebdc7f40514c2",
+      "fecha": "2026-12-21T00:43:14+00:00",
+      "titular": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "80b1f8fea3242c34",
+      "fecha": "2026-12-21T00:27:51+00:00",
+      "titular": "We're optimistic about the new Spanish government",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "fd8075ce181970da",
+      "fecha": "2026-12-21T00:19:42+00:00",
+      "titular": "US Senate passes export-control bill amid Nvidia concerns",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
