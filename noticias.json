@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-21T20:32:35.480258+00:00",
-  "total": 9,
+  "actualizado": "2026-12-22T18:27:51.235920+00:00",
+  "total": 13,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,18 +15,108 @@
   ],
   "noticias": [
     {
-      "id": "6055157d4cefa543",
-      "fecha": "2026-12-21T15:54:41+00:00",
-      "titular": "China vows measures against US laws to restrict AI chip exports",
+      "id": "27c766ab67cc14cb",
+      "fecha": "2026-12-22T15:02:11+00:00",
+      "titular": "Festive 1p supermarket veg sale causes farmer fury",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "8ae9760aafa5f600",
+      "fecha": "2026-12-22T14:38:28+00:00",
+      "titular": "China and EU criticise US move to restrict AI chip exports",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "415280fbc8c553c7",
+      "fecha": "2026-12-22T11:56:42+00:00",
+      "titular": "Roblox sued for 'empty promises' over child safety",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "926b319186162666",
+      "fecha": "2026-12-22T10:32:49+00:00",
+      "titular": "UK government borrows less than expected in November",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "a82145886a5995c2",
+      "fecha": "2026-12-22T10:12:07+00:00",
+      "titular": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "ead04f9e7173700d",
+      "fecha": "2026-12-22T07:28:17+00:00",
+      "titular": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "6c887e3aff417994",
+      "fecha": "2026-12-22T06:16:27+00:00",
+      "titular": "Families to miss out on free Christmas holiday clubs",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "3415e5aec073b63a",
+      "fecha": "2026-12-22T03:30:59+00:00",
+      "titular": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "23b6d67c74e2bcae",
+      "fecha": "2026-12-22T02:55:57+00:00",
+      "titular": "US passes bill to ban prediction market bets on death and war",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "a0af67818063bd98",
+      "fecha": "2026-12-22T00:01:13+00:00",
+      "titular": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
       "id": "6907129f9106a043",
-      "fecha": "2026-12-21T14:53:39+00:00",
+      "fecha": "2026-12-21T22:46:57+00:00",
       "titular": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -35,71 +125,21 @@
       "activos": []
     },
     {
-      "id": "1c52b23e88e60787",
-      "fecha": "2026-12-21T11:28:45+00:00",
-      "titular": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+      "id": "74775371bbd92ef7",
+      "fecha": "2026-12-21T21:00:00+00:00",
+      "titular": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "fuente": "Reserva Federal",
+      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "e41a5631e8ee2b0c",
-      "fecha": "2026-12-21T10:50:14+00:00",
-      "titular": "South East Water shareholders exploring possible sale",
+      "id": "c8068779d253e3f5",
+      "fecha": "2026-12-21T20:46:23+00:00",
+      "titular": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "c19505f10f4c63fc",
-      "fecha": "2026-12-21T05:59:06+00:00",
-      "titular": "Controversial park homes fee could be scrapped",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "ac472107f578443e",
-      "fecha": "2026-12-21T05:49:49+00:00",
-      "titular": "Hundreds given free meals at Christmas event",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "af3ebdc7f40514c2",
-      "fecha": "2026-12-21T00:43:14+00:00",
-      "titular": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "80b1f8fea3242c34",
-      "fecha": "2026-12-21T00:27:51+00:00",
-      "titular": "We're optimistic about the new Spanish government",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "fd8075ce181970da",
-      "fecha": "2026-12-21T00:19:42+00:00",
-      "titular": "US Senate passes export-control bill amid Nvidia concerns",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "enlace": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
