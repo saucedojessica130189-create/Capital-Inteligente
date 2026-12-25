@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-24T18:01:43.874055+00:00",
-  "total": 11,
+  "actualizado": "2026-12-25T18:01:59.181246+00:00",
+  "total": 3,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,111 +15,31 @@
   ],
   "noticias": [
     {
-      "id": "e27dca1367a77838",
-      "fecha": "2026-12-24T16:40:54+00:00",
-      "titular": "Sale of Meta smart glasses banned in Netherlands",
+      "id": "66a4ceedbeca145e",
+      "fecha": "2026-12-25T08:19:46+00:00",
+      "titular": "No turkey and a dip in the hot tub - living off-grid over the festive season",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "d6aebc5c044464ec",
-      "fecha": "2026-12-24T15:44:29+00:00",
-      "titular": "Council seeks to reassure people over bank details request",
+      "id": "6e2c8887450823fa",
+      "fecha": "2026-12-25T07:52:16+00:00",
+      "titular": "Christmas shows 'our fears can be met with hope beyond measure'",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "22df9d878eef14e7",
-      "fecha": "2026-12-24T15:28:06+00:00",
-      "titular": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "id": "927b54d824e30828",
+      "fecha": "2026-12-24T19:16:27+00:00",
+      "titular": "Demand for cash jumps in Canada after cyber-attack warning",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "8b29a8cb9400fba0",
-      "fecha": "2026-12-24T14:25:11+00:00",
-      "titular": "US and China agree to extend trade truce by six months",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "f13ff7154f03fc61",
-      "fecha": "2026-12-24T13:34:28+00:00",
-      "titular": "Giant airship company goes into administration",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "5d63064905eecbc4",
-      "fecha": "2026-12-24T10:01:04+00:00",
-      "titular": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "edc15050db3328fa",
-      "fecha": "2026-12-24T07:51:44+00:00",
-      "titular": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2af1527ed95824ad",
-      "fecha": "2026-12-24T07:00:55+00:00",
-      "titular": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "0a9bd8dded74b063",
-      "fecha": "2026-12-24T06:25:07+00:00",
-      "titular": "Almost four out of 10 pints are short measures",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "7846574f259ec956",
-      "fecha": "2026-12-24T06:22:37+00:00",
-      "titular": "Record numbers juggling two jobs, university says",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "e0e4f03e113c347b",
-      "fecha": "2026-12-24T03:20:17+00:00",
-      "titular": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
