@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-25T18:01:59.181246+00:00",
-  "total": 3,
+  "actualizado": "2026-12-26T17:05:00.123967+00:00",
+  "total": 7,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,31 +15,71 @@
   ],
   "noticias": [
     {
-      "id": "66a4ceedbeca145e",
-      "fecha": "2026-12-25T08:19:46+00:00",
-      "titular": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "id": "fd50458b1af2b29f",
+      "fecha": "2026-12-26T16:51:44+00:00",
+      "titular": "Boxing Day sales off to steady start, early data suggests",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "6e2c8887450823fa",
-      "fecha": "2026-12-25T07:52:16+00:00",
-      "titular": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "id": "14c547bd1305feed",
+      "fecha": "2026-12-26T16:45:35+00:00",
+      "titular": "Watch: Are Boxing Day sales as popular as they used to be?",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "927b54d824e30828",
-      "fecha": "2026-12-24T19:16:27+00:00",
-      "titular": "Demand for cash jumps in Canada after cyber-attack warning",
+      "id": "5248b9c0a44a36e0",
+      "fecha": "2026-12-26T13:00:23+00:00",
+      "titular": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "af3ebdc7f40514c2",
+      "fecha": "2026-12-26T09:50:53+00:00",
+      "titular": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "4d4023a51b58a7a9",
+      "fecha": "2026-12-26T08:08:11+00:00",
+      "titular": "Western public opinion towards AI defined by distrust, survey finds",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "bbca304173468f5f",
+      "fecha": "2026-12-26T08:00:16+00:00",
+      "titular": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "fuente": "The Guardian Business",
+      "enlace": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "f4f18dcf72babb45",
+      "fecha": "2026-12-26T07:11:56+00:00",
+      "titular": "Are influencers changing the way we see car boot sales?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
