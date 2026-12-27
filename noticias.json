@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-26T17:05:00.123967+00:00",
-  "total": 7,
+  "actualizado": "2026-12-27T17:36:18.466842+00:00",
+  "total": 5,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,71 +15,51 @@
   ],
   "noticias": [
     {
+      "id": "d57ee52324591aed",
+      "fecha": "2026-12-27T16:09:39+00:00",
+      "titular": "Historic Paris BHV department store closes after 170 years",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "100d83b27df88300",
+      "fecha": "2026-12-27T14:00:47+00:00",
+      "titular": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "d7b207f798dcdcf6",
+      "fecha": "2026-12-27T07:22:19+00:00",
+      "titular": "The woman who went from bankruptcy to helping others with money woes",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "7adcd307a3a43fcc",
+      "fecha": "2026-12-27T07:20:53+00:00",
+      "titular": "The parkour coach helping children find their courage",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
       "id": "fd50458b1af2b29f",
-      "fecha": "2026-12-26T16:51:44+00:00",
-      "titular": "Boxing Day sales off to steady start, early data suggests",
+      "fecha": "2026-12-26T18:08:04+00:00",
+      "titular": "Boxing Day sales footfall down 11% year on year",
       "fuente": "BBC Business",
       "enlace": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "14c547bd1305feed",
-      "fecha": "2026-12-26T16:45:35+00:00",
-      "titular": "Watch: Are Boxing Day sales as popular as they used to be?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "5248b9c0a44a36e0",
-      "fecha": "2026-12-26T13:00:23+00:00",
-      "titular": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "af3ebdc7f40514c2",
-      "fecha": "2026-12-26T09:50:53+00:00",
-      "titular": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4d4023a51b58a7a9",
-      "fecha": "2026-12-26T08:08:11+00:00",
-      "titular": "Western public opinion towards AI defined by distrust, survey finds",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "bbca304173468f5f",
-      "fecha": "2026-12-26T08:00:16+00:00",
-      "titular": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "f4f18dcf72babb45",
-      "fecha": "2026-12-26T07:11:56+00:00",
-      "titular": "Are influencers changing the way we see car boot sales?",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
