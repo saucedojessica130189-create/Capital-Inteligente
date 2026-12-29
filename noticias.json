@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-28T21:46:59.203159+00:00",
-  "total": 3,
+  "actualizado": "2026-12-29T19:20:49.182650+00:00",
+  "total": 4,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,31 +15,41 @@
   ],
   "noticias": [
     {
-      "id": "685e3d160f100d54",
-      "fecha": "2026-12-28T09:25:52+00:00",
-      "titular": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "id": "3bbc8e24ac684060",
+      "fecha": "2026-12-29T19:00:00+00:00",
+      "titular": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "fuente": "Reserva Federal",
+      "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "6263e927d1d273a5",
-      "fecha": "2026-12-28T08:29:23+00:00",
-      "titular": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "id": "696ad47df451b270",
+      "fecha": "2026-12-29T16:18:28+00:00",
+      "titular": "Discount retailer Poundstretcher on brink of administration",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "c324f4808337d4d9",
-      "fecha": "2026-12-28T03:37:58+00:00",
-      "titular": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "id": "8d766cd4747543b7",
+      "fecha": "2026-12-29T07:10:17+00:00",
+      "titular": "Man who sofa surfed for two years calls for housing action",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "1264cc3b9b873dcf",
+      "fecha": "2026-12-29T06:28:44+00:00",
+      "titular": "Cost of living increases debt concerns",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
