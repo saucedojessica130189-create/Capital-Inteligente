@@ -1,7 +1,7 @@
 {
   "agente": "Capital Intelligence",
-  "actualizado": "2026-12-31T19:12:56.127666+00:00",
-  "total": 13,
+  "actualizado": "2027-01-01T19:12:24.967610+00:00",
+  "total": 7,
   "estado": "datos_recopilados",
   "errores": [
     {
@@ -15,131 +15,71 @@
   ],
   "noticias": [
     {
-      "id": "6cc16fc448708692",
-      "fecha": "2026-12-31T15:16:36+00:00",
-      "titular": "Why has the US banned Chinese cars?",
+      "id": "cf38c42d9f596266",
+      "fecha": "2027-01-01T10:43:50+00:00",
+      "titular": "Energy bills rise for millions as price cap jumps by 26%",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "a1dfd0cc104b248b",
-      "fecha": "2026-12-31T12:06:55+00:00",
-      "titular": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "id": "ea4a6f618532f789",
+      "fecha": "2027-01-01T09:15:44+00:00",
+      "titular": "Energy bills are soaring - here are four things you can do",
       "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "enlace": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
     },
     {
-      "id": "e1dde2b0ecbd379d",
-      "fecha": "2026-12-31T12:00:50+00:00",
-      "titular": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "id": "c7355635153ae2e0",
+      "fecha": "2027-01-01T08:59:50+00:00",
+      "titular": "It's now easier to end a subscription - here's how to do it",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "f12545f723c3602b",
+      "fecha": "2027-01-01T06:41:47+00:00",
+      "titular": "Why it's getting easier to end your subscriptions",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "68f5dd9c046f5ad2",
+      "fecha": "2027-01-01T06:18:08+00:00",
+      "titular": "Could you be entitled to a £100 energy payment?",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "15372f75db46864e",
+      "fecha": "2027-01-01T04:10:27+00:00",
+      "titular": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "fuente": "BBC Business",
+      "enlace": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "sentimiento": "pendiente",
+      "relevancia": "pendiente",
+      "activos": []
+    },
+    {
+      "id": "848f7901c6796c7a",
+      "fecha": "2026-12-31T23:20:27+00:00",
+      "titular": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "3dcec3d3c30582e7",
-      "fecha": "2026-12-31T11:00:48+00:00",
-      "titular": "US housing market is in a slump – and next year might not be much better",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "aab87a9478a559b3",
-      "fecha": "2026-12-31T10:27:05+00:00",
-      "titular": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "b2b321e149bd31de",
-      "fecha": "2026-12-31T09:21:59+00:00",
-      "titular": "Household energy bills forecast to fall in spring - but by just 1%",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "3921bfcc26d34258",
-      "fecha": "2026-12-31T09:00:46+00:00",
-      "titular": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "4e639be27f944fb5",
-      "fecha": "2026-12-31T08:11:04+00:00",
-      "titular": "Bet365 boss gets £276m payout but profits fall",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "d67f178c42aef0d9",
-      "fecha": "2026-12-31T07:20:23+00:00",
-      "titular": "Trump signs legislation to ban Chinese cars from US market",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "a0922d12180f622c",
-      "fecha": "2026-12-31T06:00:43+00:00",
-      "titular": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "2439b1307edcd984",
-      "fecha": "2026-12-31T01:52:39+00:00",
-      "titular": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "0579597d382d6fc4",
-      "fecha": "2026-12-31T00:07:05+00:00",
-      "titular": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "fuente": "BBC Business",
-      "enlace": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "sentimiento": "pendiente",
-      "relevancia": "pendiente",
-      "activos": []
-    },
-    {
-      "id": "ca9e1e37bb67db11",
-      "fecha": "2026-12-30T21:20:02+00:00",
-      "titular": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "fuente": "The Guardian Business",
-      "enlace": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "enlace": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
       "sentimiento": "pendiente",
       "relevancia": "pendiente",
       "activos": []
